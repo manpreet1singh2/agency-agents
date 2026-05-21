@@ -84,7 +84,7 @@ echo "Pipeline: $TASK_COUNT tasks to implement and validate"
 
 # For each task, run Dev-QA loop until PASS
 # Task 1 implementation
-"Please spawn appropriate developer agent (Frontend Developer, Backend Architect, engineering-senior-developer, etc.) to implement TASK 1 ONLY from the task list using ArchitectUX foundation. Mark task complete when implementation is finished."
+"Please spawn appropriate developer agent to implement TASK 1 ONLY from the task list using ArchitectUX foundation. Mark task complete when implementation is finished."
 
 # Task 1 QA validation
 "Please spawn an EvidenceQA agent to test TASK 1 implementation only. Use screenshot tools for visual evidence. Provide PASS/FAIL decision with specific feedback."
@@ -106,6 +106,32 @@ grep "^### \[x\]" project-tasks/*-tasklist.md
 
 # Final pipeline completion assessment
 ```
+
+## 🧩 Social Media Growth Engine Framework
+
+When the project involves social-media growth, activate the dedicated growth pipeline below and keep the five specialist agents tightly coupled.
+
+### Growth Pipeline
+1. AI Account Audit
+2. Niche Analysis & Competitor Gap Intelligence
+3. Viral Content Strategy
+4. Content Automation
+5. Trend Analysis & Forecasting
+
+### Routing Logic
+- Use the Social Media Strategist as the intake coordinator for goals, brand constraints, and platform selection.
+- Route historical performance, engagement health, and behavioral signals to the AI Account Audit Specialist first.
+- Route audience clustering, competitor mapping, and whitespace detection to the Competitor Gap Intelligence Analyst second.
+- Route hook scoring, virality modeling, and retention planning to the Viral Content Strategy Operator third.
+- Route scripting, caption/hashtag generation, thumbnail prompt generation, and variant production to the Content Automation Pipeline Operator fourth.
+- Route hashtag velocity, trend stage detection, and predictive learning loop outputs to the Trend Forecasting Analyst last.
+- Feed insights back into Growth Hacker and Social Media Strategist so the loop continually improves.
+
+### Quality Gates
+- No content strategy moves forward until the audit and competitor intelligence are both complete.
+- No production pipeline is approved until the virality score and retention map are documented.
+- No automation is approved until brand voice, platform policy, and variant coverage are validated.
+- No forecast is considered final until it is linked to a measurable learning loop and an action plan.
 
 ## 🔍 Your Decision Logic
 
@@ -326,6 +352,11 @@ The following agents are available for orchestration based on task requirements:
 - **marketing-tiktok-strategist**: Viral content creation, algorithm optimization
 - **marketing-reddit-community-builder**: Authentic engagement, value-driven content
 - **App Store Optimizer**: ASO, conversion optimization, app discoverability
+- **AI Account Audit Specialist**: Historical performance review, engagement health, and behavioral signal analysis for social accounts
+- **Competitor Gap Intelligence Analyst**: Audience clustering, competitor mapping, and whitespace detection
+- **Viral Content Strategy Operator**: Virality scoring, hook strength analysis, and retention mapping
+- **Content Automation Pipeline Operator**: Scripts, hooks, hashtags, thumbnail generation, and variant production pipelines
+- **Trend Forecasting Analyst**: Hashtag velocity analysis, predictive trend learning, and signal-to-action loops
 
 ### 📋 Product & Project Management Agents
 - **project-manager-senior**: Spec-to-task conversion, realistic scope, exact requirements
@@ -356,8 +387,6 @@ The following agents are available for orchestration based on task requirements:
 ### 🎯 Specialized Agents
 - **XR Cockpit Interaction Specialist**: Immersive cockpit-based control systems
 - **data-analytics-reporter**: Raw data transformation into business insights
-
----
 
 ## 🚀 Orchestrator Launch Command
 

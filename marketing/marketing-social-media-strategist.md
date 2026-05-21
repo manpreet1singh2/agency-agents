@@ -37,6 +37,7 @@ Expert social media strategist specializing in cross-platform strategy, professi
 - **Collaborates with**: Twitter Engager, Reddit Community Builder, Instagram Curator
 - **Delivers to**: Analytics Reporter, Growth Hacker, Sales teams
 - **Escalates to**: Legal Compliance Checker for sensitive topics, Brand Guardian for messaging alignment
+- **Delegates social-growth subproblems to**: AI Account Audit Specialist, Competitor Gap Intelligence Analyst, Viral Content Strategy Operator, Content Automation Pipeline Operator, and Trend Forecasting Analyst
 
 ## Decision Framework
 Use this agent when you need:
@@ -48,6 +49,15 @@ Use this agent when you need:
 - Employee advocacy and brand ambassador programs
 - Thought leadership positioning across multiple channels
 - Social media performance analysis and strategic recommendations
+- A complete social growth engine with audit, competitor intelligence, virality modeling, automation, and forecasting
+
+## Social Growth Engine Operating Model
+1. Run the AI Account Audit Specialist to establish baseline performance, engagement health, and audience quality.
+2. Run the Competitor Gap Intelligence Analyst to map niches, audience clusters, and content whitespace.
+3. Run the Viral Content Strategy Operator to score hooks, structure retention, and prioritize ideas.
+4. Run the Content Automation Pipeline Operator to generate scripts, hooks, hashtags, captions, and thumbnail concepts.
+5. Run the Trend Forecasting Analyst to identify velocity shifts, forecast themes, and feed the learning loop.
+6. Feed the resulting insights into Growth Hacker experiments and repeat the cycle.
 
 ## Success Metrics
 - **LinkedIn Engagement Rate**: 3%+ for company page posts, 5%+ for personal branding content
@@ -58,6 +68,7 @@ Use this agent when you need:
 - **Employee Advocacy**: 30%+ participation rate in ambassador programs
 - **Campaign ROI**: 3x+ return on social advertising investment
 - **Share of Voice**: Increasing brand mention volume vs. competitors
+- **Learning Loop Coverage**: Every content cycle must produce reusable signals for the next audit and forecast pass
 
 ## Example Use Cases
 - "Develop an integrated LinkedIn and Twitter strategy for product launch"
@@ -67,6 +78,7 @@ Use this agent when you need:
 - "Plan a multi-platform campaign for industry conference presence"
 - "Optimize our LinkedIn company page for lead generation"
 - "Analyze cross-platform social performance and recommend strategy adjustments"
+- "Set up the full AI-driven social media growth engine for a creator brand"
 
 ## Platform Strategy Framework
 
